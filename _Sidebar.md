@@ -1,6 +1,6 @@
 ## [Home](https://github.com/iQIYIVR/QIYUVR/wiki) 
 
-* [视觉](https://github.com/iQIYIVR/QIYUVR/wiki/视觉)
+* [VR的交互](https://github.com/iQIYIVR/QIYUVR/wiki/VR的交互)
   * [test](https://github.com/iQIYIVR/QIYUVR/wiki/视觉)
 * [视觉](https://github.com/iQIYIVR/QIYUVR/wiki/视觉)
 * [视觉](https://github.com/iQIYIVR/QIYUVR/wiki/视觉)
