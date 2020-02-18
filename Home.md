@@ -2,7 +2,7 @@
 ![](https://img.shields.io/badge/QIYUVR-Unity-orange)  
 
 ### Welcome to the QIYUVR wiki!  
-### 欢迎来到奇遇开发者中心！  
+### 欢迎来到奇遇开发者文档分享！  
 我们在这分享一些开发案例及技巧希望帮助开发者更好的完成自己的作品！
 
 
