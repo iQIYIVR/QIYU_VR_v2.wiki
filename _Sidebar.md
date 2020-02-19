@@ -2,8 +2,8 @@
 
 ### 2016年文档
 * [VR概览](https://github.com/iQIYIVR/QIYUVR/wiki/VR概览)
-* [视频与图片](https://github.com/iQIYIVR/QIYUVR/wiki/VR中的视频与图片)
 * [界面交互](https://github.com/iQIYIVR/QIYUVR/wiki/界面交互)
+* [视频与图片](https://github.com/iQIYIVR/QIYUVR/wiki/VR中的视频与图片)
 
 ### 2020年文档
 * [视觉](https://github.com/iQIYIVR/QIYUVR/wiki/视觉)
