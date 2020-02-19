@@ -11,6 +11,6 @@
 * [视频与图片](https://github.com/iQIYIVR/QIYUVR/wiki/VR中的视频与图片)  
 
 ### 2020年文档
-* [VR的交互](https://github.com/iQIYIVR/QIYUVR/wiki/VR的交互) 
+* [开发者扶持](https://github.com/iQIYIVR/QIYUVR/wiki/开发者扶持计划) 
 
 
