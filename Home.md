@@ -6,7 +6,7 @@
 ### 欢迎来到奇遇开发者文档分享！  
 我们在这分享一些基础信息，开发案例及技巧希望帮助开发者更好的完成自己的作品！  
 
-### 2016年文档  
+### 以往文档  
 * [VR概览](https://github.com/iQIYIVR/QIYUVR/wiki/VR概览)  
 * [界面交互](https://github.com/iQIYIVR/QIYUVR/wiki/界面交互)  
 * [视频与图片](https://github.com/iQIYIVR/QIYUVR/wiki/VR中的视频与图片)  
