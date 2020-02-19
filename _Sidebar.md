@@ -8,5 +8,6 @@
 
 ## 2020年文档
 * [视觉](https://github.com/iQIYIVR/QIYUVR/wiki/视觉)
+  * [test](https://github.com/iQIYIVR/QIYUVR/wiki/视觉)
 * [视觉](https://github.com/iQIYIVR/QIYUVR/wiki/视觉)
 * [视觉](https://github.com/iQIYIVR/QIYUVR/wiki/视觉)
