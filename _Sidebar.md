@@ -1,4 +1,4 @@
-## [Home](https://github.com/iQIYIVR/QIYUVR/wiki) 
+### [Home](https://github.com/iQIYIVR/QIYUVR/wiki) 
 
 ### 2016年文档
 * [VR的交互](https://github.com/iQIYIVR/QIYUVR/wiki/VR的交互)
