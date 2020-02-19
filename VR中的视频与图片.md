@@ -24,7 +24,8 @@
 在虚拟现实中将不同类型的视频素材赋予不同的介质可以获得不同的观看体验。  
 
 **球形包裹**:即360度全景视频，视频被包裹在球体上，用户在球体中心进行观看形成视觉全范围的覆盖。  
-![](https://github.com/iQIYIVR/QIYUVR/blob/master/images/qiuxingbaoguo.png)
+![](https://github.com/iQIYIVR/QIYUVR/blob/master/images/qiuxingbaoguo.png)  
+
 **矩形附着**:视频被平贴在矩形上，即形成的虚拟大屏幕的观看体验。  
 ![](https://github.com/iQIYIVR/QIYUVR/blob/master/images/juxinbaoguo.png)  
 
