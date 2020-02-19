@@ -1,6 +1,6 @@
 ### [Home](https://github.com/iQIYIVR/QIYUVR/wiki) 
 
-### 2016年文档
+### 以往文档
 * [VR概览](https://github.com/iQIYIVR/QIYUVR/wiki/VR概览)
 * [界面交互](https://github.com/iQIYIVR/QIYUVR/wiki/界面交互)
 * [视频与图片](https://github.com/iQIYIVR/QIYUVR/wiki/VR中的视频与图片)
